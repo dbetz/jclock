@@ -46,7 +46,9 @@ ends at 2:00 a.m. on the first Sunday of November (at 2 a.m. the local time beco
 // Board: Adafruit Feather ESP32-S3
 // Flash Mode: QIO 80MHz
 // Flash Size: 4MG (32Mb)
-// Partition Scheme: Huge APP (2MB No OTA, 2MB SPIFFS)
+// Partition Scheme: No OTA (2MB APP/2MB SPIFFS)
+
+// use CMD-Shift-P to access the LittleFS loader
 
 /* wiring: (module pin - ESP32 pin)
 
